@@ -1,0 +1,31 @@
+﻿# Optional Gemini backend (not required when using Ollama)
+google-genai>=1.0.0
+
+# Speech recognition
+SpeechRecognition>=3.10.0
+
+# Audio I/O
+# On Windows: use PyAudioWPatch (drop-in replacement that fixes WASAPI issues)
+PyAudioWPatch>=0.2.14 ; sys_platform == "win32"
+# On Linux/macOS: standard PyAudio
+PyAudio>=0.2.14       ; sys_platform != "win32"
+
+# Text-to-speech
+pyttsx3>=2.90
+
+# GUI
+customtkinter>=5.2.0
+Pillow>=10.0.0
+
+# Web / data
+requests>=2.31.0
+
+# Optional features (safe to remove if unused)
+wikipedia>=1.4.0
+pywhatkit>=5.4.0
+psutil>=5.9.0
+
+# OFFLINE MODE (STT without internet)
+# Uncomment if you set OFFLINE_MODE=1 in .env
+# openai-whisper>=20231117
+# torch>=2.0.0
